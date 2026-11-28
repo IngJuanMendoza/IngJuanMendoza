@@ -9,19 +9,19 @@ I turn raw data into clear answers with SQL. I have experience designing relatio
 
 ## 📊 Projects
 
-### [Data Analyst Portfolio](https://github.com/Juaned2021/data-analyst-portfolio)
+### [Data Analyst Portfolio](https://github.com/IngJuanMendoza/data-analyst-portfolio)
 Five end-to-end projects built around the skills that analyst job postings ask for.
 `SQL` `DuckDB` `Excel` `Python` `pandas` `Plotly` `statistics`
 
 | Project | What it shows |
 |---|---|
-| [Sales SQL warehouse](https://github.com/Juaned2021/data-analyst-portfolio/tree/main/02-sales-sql-warehouse) | ETL into a star schema, data-quality tests, window functions, cohorts, RFM segmentation |
-| [Excel KPI report & dashboard](https://github.com/Juaned2021/data-analyst-portfolio/tree/main/03-sales-dashboard-excel) | Live formulas (SUMIFS, INDEX/MATCH), year selector, conditional formatting, Power BI-ready model |
-| [Job-market analysis](https://github.com/Juaned2021/data-analyst-portfolio/tree/main/01-job-market-analysis) | Which skills 550 postings ask for at each seniority level |
-| [COP/USD forecasting](https://github.com/Juaned2021/data-analyst-portfolio/tree/main/04-trm-forecasting) | Official open data, statistical tests, model backtesting |
-| [A/B test analysis](https://github.com/Juaned2021/data-analyst-portfolio/tree/main/05-ab-test-analysis) | Experiment design, hypothesis testing, decision memo |
+| [Sales SQL warehouse](https://github.com/IngJuanMendoza/data-analyst-portfolio/tree/main/02-sales-sql-warehouse) | ETL into a star schema, data-quality tests, window functions, cohorts, RFM segmentation |
+| [Excel KPI report & dashboard](https://github.com/IngJuanMendoza/data-analyst-portfolio/tree/main/03-sales-dashboard-excel) | Live formulas (SUMIFS, INDEX/MATCH), year selector, conditional formatting, Power BI-ready model |
+| [Job-market analysis](https://github.com/IngJuanMendoza/data-analyst-portfolio/tree/main/01-job-market-analysis) | Which skills 550 postings ask for at each seniority level |
+| [COP/USD forecasting](https://github.com/IngJuanMendoza/data-analyst-portfolio/tree/main/04-trm-forecasting) | Official open data, statistical tests, model backtesting |
+| [A/B test analysis](https://github.com/IngJuanMendoza/data-analyst-portfolio/tree/main/05-ab-test-analysis) | Experiment design, hypothesis testing, decision memo |
 
-### [Web Scraping Portfolio](https://github.com/Juaned2021/web-scraping-portfolio)
+### [Web Scraping Portfolio](https://github.com/IngJuanMendoza/web-scraping-portfolio)
 Data collection from start to finish: extract → clean → validate → deliver. It handles pagination, JavaScript-rendered pages and infinite scroll, and every run delivers Excel, CSV and JSON files plus a report.
 `Python` `Playwright` `BeautifulSoup` `pandas`
 
